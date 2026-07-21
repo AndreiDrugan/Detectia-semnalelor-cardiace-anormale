@@ -1,4 +1,4 @@
-# Clasificarea Semnalelor ECG (Computer Vision / PyTorch)
+# Detecția semnalelor cardiace anormale (Computer Vision / PyTorch)
 
 O soluție de Computer Vision bazată pe Deep Learning și Transfer Learning pentru clasificarea imaginilor electrocardiogramei (ECG) în două categorii: **ECG Normal** (`0`) și **ECG Anormal** (`1`).
 
